@@ -1,3 +1,11 @@
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,30:3d464f,50:8c98a4,70:3d464f,100:0d1117&height=4&section=header" width="100%" />
+
+<p align="center">
+  <img src="./image.png" width="100%" alt="Banner" />
+</p>
+
+<h3 align="center"> ━━━━━━  ❖  ━━━━━━ </h3>
+
 ## Hello World, I'm Ahmed El-Shazly 👋
 
 ### About Me 🚀
