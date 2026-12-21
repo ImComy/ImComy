@@ -1,34 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" width="960" height="156" role="img" aria-label="Ahmed El-Shazly — ImComy">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" width="960" height="150" role="img" aria-label="Hey, I'm Ahmed — ImComy">
   <defs>
     <style>
-      .wm { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 800; fill: #F4F4F5; letter-spacing: -1.5px; }
+      .wm { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-weight: 800; fill: #F4F4F5; letter-spacing: -1.2px; }
       .sub { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 500; fill: #A1A1AA; }
       .acc { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 600; fill: #F97316; }
     </style>
   </defs>
 
-  <!-- Flat warm charcoal surface -->
-  <rect x="0" y="0" width="960" height="156" rx="10" fill="#121214" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="959" height="149" rx="12" fill="#121214" stroke="#27272A" stroke-width="1"/>
+  <rect x="0" y="0" width="6" height="150" rx="3" fill="#F97316"/>
 
-  <!-- Subtle diagonal warm-amber geometric accent on right -->
-  <g opacity="0.16">
-    <line x1="760" y1="0" x2="660" y2="156" stroke="#F97316" stroke-width="1"/>
-    <line x1="800" y1="0" x2="700" y2="156" stroke="#F97316" stroke-width="1"/>
-    <line x1="840" y1="0" x2="740" y2="156" stroke="#F97316" stroke-width="1"/>
-    <line x1="880" y1="0" x2="780" y2="156" stroke="#F97316" stroke-width="1"/>
+  <g opacity="0.14">
+    <line x1="770" y1="0" x2="675" y2="150" stroke="#F97316" stroke-width="1"/>
+    <line x1="810" y1="0" x2="715" y2="150" stroke="#F97316" stroke-width="1"/>
+    <line x1="850" y1="0" x2="755" y2="150" stroke="#F97316" stroke-width="1"/>
+    <line x1="890" y1="0" x2="795" y2="150" stroke="#F97316" stroke-width="1"/>
   </g>
 
-  <!-- Bold warm-orange accent bar -->
-  <rect x="0" y="0" width="6" height="156" fill="#F97316"/>
-
-  <!-- Editorial wordmark -->
-  <text x="44" y="64" font-size="13" class="acc">01 / PROFILE &nbsp;&nbsp;—&nbsp;&nbsp; @ImComy</text>
-  <text x="44" y="109" font-size="44" class="wm">Ahmed El-Shazly</text>
-  <text x="44" y="135" font-size="13" class="sub">Ismailia, Egypt &nbsp;·&nbsp; Suez Canal University &nbsp;·&nbsp; MERN &amp; UI/UX</text>
-
-  <!-- Minimal corner mark -->
-  <g transform="translate(866, 52)">
-    <rect x="0" y="0" width="52" height="52" rx="10" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-    <text x="26" y="34" text-anchor="middle" font-size="22" class="acc">AC</text>
-  </g>
+  <text x="44" y="56" font-size="13" class="acc">@ImComy</text>
+  <text x="44" y="102" font-size="42" class="wm">Hey, I'm Ahmed</text>
+  <text x="44" y="128" font-size="13" class="sub">Ismailia, Egypt  ·  CS Student  ·  Web Dev &amp; UI/UX</text>
 </svg>
