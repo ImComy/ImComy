@@ -9,22 +9,23 @@
 
 ### Connect with me 📡
 <p align="center">
-  <a href="https://imcomy.dev">
+  <a href="https://imcomy.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/ahmed-el-shazly-986a08286/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjlWMTEuNjFjMC0xLjAyOC0uMDE5LTIuMzUxLTEuNDMzLTIuMzUxLTEuNDM1IDAtMS42NTUgMS4xMjEtMS42NTUgMi4yNzd2NS45MTVIMy41NTlWOS4wMDJoMy40MTJ2MS41NjhoLjA0OGMuNDc1LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAyIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI3N3pNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOS4wMDJoMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/ahmed-el-shazly-986a08286/" target="_blank">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://codeforces.com/profile/Im_Comy">
+  <a href="https://codeforces.com/profile/Im_Comy" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
-  <a href="https://leetcode.com/u/ImComy/">
+  <a href="https://leetcode.com/u/ImComy/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://discord.com/users/713394083179135026">
+  <a href="https://discord.com/users/713394083179135026" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
+
 
 ---
 
@@ -86,3 +87,9 @@
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ImComy/ImComy/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
+
+---
+
+<p align="center">
+  <sub><i>"In great attempts it is glorious to even fail."</i></sub>
+</p>
