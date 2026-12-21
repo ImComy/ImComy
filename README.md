@@ -1,31 +1,19 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Hey, I'm Ahmed — ImComy" width="100%" />
-</div>
+## Hello World, I'm Ahmed El-Shazly 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=620&height=30&lines=CS+student+who+loves+building+stuff+for+the+web;MERN+stack+developer+%26+UI%2FUX+designer;Always+tinkering+with+Linux%2C+PWAs+%26+extensions;Say+hi+anytime+%F0%9F%91%8B" alt="Typing tagline" />
-</p>
+### About Me 🚀
+- 🔭 I’m a Computer Science student building full-stack web apps with the **MERN Stack**.
+- 🌱 I am passionate about Web Dev & UI/UX, and I enjoy learning new things.
+- 📫 How to reach me:
+  - Email me at <a href="mailto:ahmedcomy74@gmail.com">ahmedcomy74@gmail.com</a>
 
-<p align="center">
+### Connect with me 📡
+<p align="left">
   <a href="https://imcomy.dev"><img src="https://img.shields.io/badge/imcomy.dev-18181B?style=flat-square&logo=vercel&logoColor=F97316" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ahmed-el-shazly-986a08286/"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=F97316" alt="LinkedIn" /></a>
-  <a href="mailto:ahmedcomy74@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=F97316" alt="Email" /></a>
   <a href="https://codeforces.com/profile/Im_Comy"><img src="https://img.shields.io/badge/Codeforces-18181B?style=flat-square&logo=codeforces&logoColor=F97316" alt="Codeforces" /></a>
   <a href="https://leetcode.com/u/ImComy/"><img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=F97316" alt="LeetCode" /></a>
   <a href="https://discord.com/users/713394083179135026"><img src="https://img.shields.io/badge/Discord-18181B?style=flat-square&logo=discord&logoColor=F97316" alt="Discord" /></a>
 </p>
-
----
-
-### A bit about me
-
-- Hey! I'm **Ahmed** (aka **Comy**), a Computer Science student at **Suez Canal University**.
-- I enjoy building full-stack web apps with the **MERN stack**, designing clean interfaces in **Figma**, and making small tools like browser extensions & PWAs.
-- Big fan of clean setups — I spend a lot of time tinkering with **Linux / i3wm** and **Vim**.
-- Always learning something new and down to chat or build cool things together.
-- I speak **Arabic**, **English**, and a bit of **German**.
-
-<br />
 
 ### Tech I use
 
