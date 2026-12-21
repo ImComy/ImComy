@@ -3,90 +3,78 @@
 ### About Me 🚀
 - 🔭 I’m a Computer Science student building full-stack web apps with the **MERN Stack**.
 - 🌱 I am passionate about Web Dev & UI/UX, and I enjoy learning new things.
-- 📫 How to reach me:
-  - Email me at <a href="mailto:ahmedcomy74@gmail.com">ahmedcomy74@gmail.com</a>
+- 📫 Reach me at <a href="mailto:ahmedcomy74@gmail.com">ahmedcomy74@gmail.com</a>
+
+---
 
 ### Connect with me 📡
-<p align="left">
-  <a href="https://imcomy.dev"><img src="https://img.shields.io/badge/imcomy.dev-18181B?style=flat-square&logo=vercel&logoColor=F97316" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ahmed-el-shazly-986a08286/"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=F97316" alt="LinkedIn" /></a>
-  <a href="https://codeforces.com/profile/Im_Comy"><img src="https://img.shields.io/badge/Codeforces-18181B?style=flat-square&logo=codeforces&logoColor=F97316" alt="Codeforces" /></a>
-  <a href="https://leetcode.com/u/ImComy/"><img src="https://img.shields.io/badge/LeetCode-18181B?style=flat-square&logo=leetcode&logoColor=F97316" alt="LeetCode" /></a>
-  <a href="https://discord.com/users/713394083179135026"><img src="https://img.shields.io/badge/Discord-18181B?style=flat-square&logo=discord&logoColor=F97316" alt="Discord" /></a>
+<p align="center">
+  <a href="https://imcomy.dev">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-el-shazly-986a08286/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjlWMTEuNjFjMC0xLjAyOC0uMDE5LTIuMzUxLTEuNDMzLTIuMzUxLTEuNDM1IDAtMS42NTUgMS4xMjEtMS42NTUgMi4yNzd2NS45MTVIMy41NTlWOS4wMDJoMy40MTJ2MS41NjhoLjA0OGMuNDc1LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAyIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI3N3pNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOS4wMDJoMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://codeforces.com/profile/Im_Comy">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  <a href="https://leetcode.com/u/ImComy/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://discord.com/users/713394083179135026">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
 </p>
 
-### Tech I use
+---
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=dotnet&logoColor=A1A1AA" />
-  <img src="https://img.shields.io/badge/C%2B%2B-18181B?style=flat-square&logo=cplusplus&logoColor=A1A1AA" />
-</p>
+### Tech Stack
 
-**Frontend & UI**
-<p>
-  <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=F4F4F5" />
-  <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Sass-18181B?style=flat-square&logo=sass&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Bootstrap-18181B?style=flat-square&logo=bootstrap&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Redux-18181B?style=flat-square&logo=redux&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Material_UI-18181B?style=flat-square&logo=mui&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Radix_UI-18181B?style=flat-square&logo=radixui&logoColor=F4F4F5" />
-  <img src="https://img.shields.io/badge/Framer_Motion-18181B?style=flat-square&logo=framer&logoColor=F4F4F5" />
-  <img src="https://img.shields.io/badge/jQuery-18181B?style=flat-square&logo=jquery&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=A1A1AA" />
-</p>
+- **Languages**
+  - *Web & Scripting:*  
+    <img src="https://skillicons.dev/icons?i=js,ts,py,bash" alt="Web and Scripting Languages" />
+  - *Systems & Database:*  
+    <img src="https://skillicons.dev/icons?i=cs,cpp,postgres" alt="Systems and Database Languages" />
 
-**Backend & Data**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Express.js-18181B?style=flat-square&logo=express&logoColor=F4F4F5" />
-  <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Mongoose-18181B?style=flat-square&logo=mongoose&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/REST_APIs-18181B?style=flat-square&logo=fastapi&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/.NET-18181B?style=flat-square&logo=dotnet&logoColor=A1A1AA" />
-  <img src="https://img.shields.io/badge/SQL_Server-18181B?style=flat-square&logo=microsoftsqlserver&logoColor=A1A1AA" />
-</p>
+- **Frontend & UI**
+  - *Core & Frameworks:*  
+    <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,jquery" alt="Core Frontend" />
+    - Also: **React Native**
+  - *Styling & Motion:*  
+    <img src="https://skillicons.dev/icons?i=tailwind,sass,bootstrap,mui" alt="Styling Libraries" />
+    - Also: **Radix UI** · **Framer Motion** · **Redux**
 
-**Tools & Setup**
-<p>
-  <img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/CI%2FCD-18181B?style=flat-square&logo=githubactions&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=F4F4F5" />
-  <img src="https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Vim-18181B?style=flat-square&logo=vim&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Illustrator-18181B?style=flat-square&logo=adobeillustrator&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/WXT-18181B?style=flat-square&logo=googlechrome&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/PWA_%2F_Workbox-18181B?style=flat-square&logo=pwa&logoColor=F97316" />
-  <img src="https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=F97316" />
-</p>
+- **Backend & Data**
+  - *MERN & APIs:*  
+    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="MERN Backend" />
+    - Also: **Mongoose** · **REST APIs**
+  - *.NET & SQL:*  
+    <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" />
+    - Also: **SQL Server**
 
-<br />
+- **Tools & Setup**
+  - *DevOps & Environment:*  
+    <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,linux,vim,postman" alt="DevOps and Tools" />
+  - *Design & Extensions:*  
+    <img src="https://skillicons.dev/icons?i=figma,ai" alt="Design Tools" />
+    - Also: **WXT** · **PWA / Workbox**
+
+---
 
 ### Activity
 
 <table>
   <tr>
     <td align="center" width="52%">
-      <img src="https://github-readme-stats.vercel.app/api?username=ImComy&show_icons=true&hide_border=true&bg_color=121214&title_color=F97316&icon_color=FB923C&text_color=D4D4D8&include_all_commits=true&count_private=true" width="100%" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=ImComy&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark" width="100%" alt="GitHub Stats" />
     </td>
     <td align="center" width="48%">
-      <img src="https://streak-stats.demolab.com?user=ImComy&hide_border=true&background=121214&stroke=27272A&ring=F97316&fire=FB923C&currStreakLabel=F97316&sideLabels=D4D4D8&dates=71717A&currStreakNum=F4F4F5&sideNums=F4F4F5" width="100%" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com?user=ImComy&hide_border=true&theme=github-dark-blue" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImComy&layout=compact&langs_count=6&hide_border=true&bg_color=121214&title_color=F97316&text_color=D4D4D8&exclude_repo=LowEnd-PC-Bloodborne,BloodBorne-Port,FuckDeleteIt,UniversalScalers-Vulkan,dataStructures,we-re-balling,-school-project" width="430" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImComy&layout=compact&langs_count=6&hide_border=true&theme=github_dark&exclude_repo=LowEnd-PC-Bloodborne,BloodBorne-Port,FuckDeleteIt,UniversalScalers-Vulkan,dataStructures,we-re-balling,-school-project" width="430" alt="Top Languages" />
     </td>
   </tr>
 </table>
