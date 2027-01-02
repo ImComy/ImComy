@@ -72,29 +72,13 @@
 
 ### Activity
 
-<table>
-  <tr>
-    <td align="center" width="52%">
-      <img src="https://github-readme-stats.vercel.app/api?username=ImComy&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark" width="100%" alt="GitHub Stats" />
-    </td>
-    <td align="center" width="48%">
-      <img src="https://streak-stats.demolab.com?user=ImComy&hide_border=true&theme=github-dark-blue" width="100%" alt="GitHub Streak" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImComy&layout=compact&langs_count=6&hide_border=true&theme=github_dark&exclude_repo=LowEnd-PC-Bloodborne,BloodBorne-Port,FuckDeleteIt,UniversalScalers-Vulkan,dataStructures,we-re-balling,-school-project" width="430" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ImComy/ImComy/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ImComy/ImComy/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/ImComy/ImComy/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
+<p align="center">
+  <img src="./assets/activity-streaks.svg" width="310" alt="Streaks &amp; Lifetime" />
+  <img src="./assets/activity-languages.svg" width="310" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="./assets/activity-heatmap.svg" width="100%" alt="Contributions" />
+</p>
 
 ---
 
